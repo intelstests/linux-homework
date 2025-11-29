@@ -1,0 +1,14 @@
+<!DOCTYPE html>
+<html>
+<head><meta charset="utf-8"><title>Register</title></head>
+<body>
+  <h1>Register</h1>
+  <% if (message) { %><p style="color:red;"><%= message %></p><% } %>
+  <form method="post" action="/app001/register">
+    <label>Username: <input name="username" /></label><br>
+    <label>Password: <input type="password" name="password" /></label><br>
+    <button type="submit">Register</button>
+  </form>
+  <p><a href="/app001/login">Login</a></p>
+</body>
+</html>

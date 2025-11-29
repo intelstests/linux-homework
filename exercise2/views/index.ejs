@@ -1,0 +1,13 @@
+<!DOCTYPE html>
+<html>
+<head><meta charset="utf-8"><title>App001 - Home</title></head>
+<body>
+  <h1>App001 Home</h1>
+  <% if (user) { %>
+    <p>Welcome <%= user.username %> | <a href="<%= '/app001/logout' %>">Logout</a></p>
+  <% } else { %>
+    <p><a href="<%= '/app001/register' %>">Register</a> | <a href="<%= '/app001/login' %>">Login</a></p>
+  <% } %>
+  <p>This is a minimal authentication example. Make sure you created the <code>users</code> table in the <code>db001</code> database.</p>
+</body>
+</html>
